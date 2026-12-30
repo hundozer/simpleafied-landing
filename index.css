@@ -309,8 +309,6 @@ html.modal-open { overflow: hidden; }
 }
 
 
-/* Footer legal */
-.legal { text-align: center; font-size: 12.5px; margin-top: 8px; color: var(--text-3); }
 .consent a { color: var(--text); text-underline-offset: 3px; }
 .copy a { color: inherit; text-underline-offset: 3px; }
 
